@@ -14,3 +14,4 @@ feature p4 commit 2 line for file 1
 feature p4 commit 3 line for file 1
 feature p7 commit 1 line for file 1
 feature p7 commit 2 line for file 1
+feature p9 commit 1 line for file 1

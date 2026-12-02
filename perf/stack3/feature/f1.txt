@@ -3,3 +3,4 @@ feature p1 commit 2 line for file 1
 feature p1 commit 3 line for file 1
 feature p1 commit 4 line for file 1
 feature p1 commit 5 line for file 1
+feature p2 commit 1 line for file 1

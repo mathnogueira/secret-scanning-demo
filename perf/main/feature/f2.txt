@@ -7,3 +7,4 @@ feature p2 commit 1 line for file 2
 feature p2 commit 2 line for file 2
 feature p2 commit 3 line for file 2
 feature p3 commit 1 line for file 2
+feature p3 commit 2 line for file 2
